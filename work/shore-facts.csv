@@ -1,0 +1,74 @@
+fact,value,unit,period_start,period_end,status,source_file,source_place,stated_by,stated_on
+elec.bill.total_usd,56238.89,USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Total due line, bottom right","Kestrin Energy (issuer)",2026-11-05
+elec.bill.issued_on,2026-11-05,date,2026-11-05,2026-11-05,documented,IMG_4471.jpg,"page 1, Bill date field","Kestrin Energy (issuer)",2026-11-05
+elec.bill.due_on,2026-11-26,date,2026-11-26,2026-11-26,documented,IMG_4471.jpg,"page 1, Please pay by line","Kestrin Energy (issuer)",2026-11-05
+elec.bill.number,26-110-0412,text,,,documented,IMG_4471.jpg,"page 1, Bill number field","Kestrin Energy (issuer)",2026-11-05
+elec.bill.account,30-118-4471,text,,,documented,IMG_4471.jpg,"page 1, Account number field","Kestrin Energy (issuer)",2026-11-05
+elec.bill.kwh.day,299808,kWh,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Charges table, Day energy quantity column","Kestrin Energy (issuer)",2026-11-05
+elec.bill.kwh.night,68851,kWh,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Charges table, Night energy quantity column","Kestrin Energy (issuer)",2026-11-05
+elec.bill.kwh.total,368659,kWh,2026-10-01,2026-10-31,derived,IMG_4471.jpg,"day 299,808 + night 68,851; matches IMG_4471 charge rows and report p2",computed from bill,2026-11-05
+elec.bill.charge.day_usd,"41373.50",USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Charges table, Day energy amount column","Kestrin Energy (issuer)",2026-11-05
+elec.bill.charge.night_usd,"6058.89",USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Charges table, Night energy amount column","Kestrin Energy (issuer)",2026-11-05
+elec.bill.charge.standing_usd,"434.00",USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Charges table, Standing charge amount column","Kestrin Energy (issuer)",2026-11-05
+elec.bill.charge.demand_usd,"8372.50",USD,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Charges table, Demand charge amount column","Kestrin Energy (issuer)",2026-11-05
+elec.bill.maximum_demand,985,kW,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Meter readings table, Maximum demand row","Kestrin Energy (issuer)",2026-11-05
+elec.bill.read_type,actual,A/E/R,2026-10-01,2026-10-31,documented,IMG_4471.jpg,"page 1, Meter readings table, Read type column A/A/R","Kestrin Energy (issuer)",2026-11-05
+elec.bill.total_usd,54956.00,USD,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,"page 1, Total due, photo rotated 90 degrees; meter rows marked E","Kestrin Energy (issuer)",2026-12-03
+elec.bill.issued_on,2026-12-03,date,2026-12-03,2026-12-03,documented,IMG_4502.jpg,"page 1, Bill date field","Kestrin Energy (issuer)",2026-12-03
+elec.bill.due_on,2026-12-24,date,2026-12-24,2026-12-24,documented,IMG_4502.jpg,"page 1, Please pay by line","Kestrin Energy (issuer)",2026-12-03
+elec.bill.number,26-120-0388,text,,,documented,IMG_4502.jpg,"page 1, Bill number field","Kestrin Energy (issuer)",2026-12-03
+elec.bill.kwh.day,293600,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,"page 1, Charges table, Day energy quantity column","Kestrin Energy (issuer)",2026-12-03
+elec.bill.kwh.night,68900,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,"page 1, Charges table, Night energy quantity column","Kestrin Energy (issuer)",2026-12-03
+elec.bill.kwh.total,362500,kWh,2026-11-01,2026-11-30,estimated,IMG_4502.jpg,"day 293,600 + night 68,900; both readings estimated",computed from bill,2026-12-03
+elec.bill.maximum_demand,936,kW,2026-11-01,2026-11-30,documented,IMG_4502.jpg,"page 1, Charges table, Demand charge quantity 936 kW","Kestrin Energy (issuer)",2026-12-03
+elec.bill.read_type,estimated,A/E/R,2026-11-01,2026-11-30,documented,IMG_4502.jpg,"page 1, Meter readings, Read type column shows E on Day and Night","Kestrin Energy (issuer)",2026-12-03
+report.issued_on,2026-11-30,date,2026-11-30,2026-11-30,documented,scan_20261130_0912.pdf,"page 1, Report date field (scanned, OCR)","Imre Kader (maintenance and energy lead)",2026-11-30
+water.ro.permeate_flow.normal,14.0,m3/h,,,documented,scan_20261130_0912.pdf,"page 1, section 2 Measurements, RO permeate flow normal","Imre Kader (maintenance and energy lead)",2026-11-30
+water.ro.permeate_flow,2.5,m3/h,2026-11-16,2026-11-16,documented,scan_20261130_0912.pdf,"page 1, section 2 Measurements, 16/11/2026","Imre Kader (maintenance and energy lead)",2026-11-30
+water.ro.permeate_flow,2.3,m3/h,2026-11-23,2026-11-23,documented,scan_20261130_0912.pdf,"page 1, section 2 Measurements, 23/11/2026","Imre Kader (maintenance and energy lead)",2026-11-30
+cold.glycol_setpoint,-1.0,°C,,,documented,scan_20261130_0912.pdf,"page 1, section 2 Measurements, Glycol supply setpoint","Imre Kader (maintenance and energy lead)",2026-11-30
+cold.store.temperature,4.9,°C,2026-11-12,2026-11-12,documented,scan_20261130_0912.pdf,"page 1, section 2 Measurements, Cold store 12/11/2026 14:00","Imre Kader (maintenance and energy lead)",2026-11-30
+cold.cooling_job.description,"glycol supply setpoint changed from -2.0 C to -1.0 C, bypass valve repaired",text,2026-07-20,2026-07-20,documented,scan_20261130_0912.pdf,"page 2, section 3 Energy notes, Cooling job of 20/07/2026","Imre Kader (maintenance and energy lead)",2026-11-30
+cold.cooling_job.saving_claim,about one third less cooling energy,text,,,reported_secondary,scan_20261130_0912.pdf,"page 2, section 3 Energy notes; cites assistant pilot report September 2026","Imre Kader (maintenance and energy lead)",2026-11-30
+elec.bill.october_kwh,368659,kWh,2026-10-01,2026-10-31,reported,scan_20261130_0912.pdf,"page 2, section 3 Energy notes, Electricity October 2026","Imre Kader (maintenance and energy lead)",2026-11-30
+maintenance.WO-2611-04.status,open,text,2026-11-16,2026-11-30,documented,scan_20261130_0912.pdf,"page 1, section 1 Work orders, RO membranes fouled, CIP 20/11 no gain","Imre Kader (maintenance and energy lead)",2026-11-30
+maintenance.WO-2611-05.status,open,text,2026-11-23,2026-11-30,documented,scan_20261130_0912.pdf,"page 1, section 1 Work orders, permeate 2.3 m3/h, membranes due 04/12/2026","Imre Kader (maintenance and energy lead)",2026-11-30
+maintenance.WO-2611-01.status,closed,text,2026-11-02,2026-11-07,documented,scan_20261130_0912.pdf,"page 1, section 1 Work orders, Filler A and B valves worn speed 60%, new valves 07/11","Imre Kader (maintenance and energy lead)",2026-11-30
+price.CAN-330-B,96.4000,"per 1,000",2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,"Price list 2026!D7, code CAN-330-B","Halvorsen Packaging (supplier)",2026-04-01
+price.CAN-330-B,106.0400,"per 1,000",2026-12-01,open,documented,Halvorsen_price_list_2026.xlsx,"Price update Dec!D6, code CAN-330-B","Halvorsen Packaging (supplier)",2026-12-01
+price.BTL-G33,248.0000,"per 1,000",2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,"Price list 2026!D21, code BTL-G33","Halvorsen Packaging (supplier)",2026-04-01
+price.BTL-G33,270.3200,"per 1,000",2026-12-01,open,documented,Halvorsen_price_list_2026.xlsx,"Price update Dec!D18, code BTL-G33","Halvorsen Packaging (supplier)",2026-12-01
+price.END-202-T,,"per 1,000",2026-04-01,2027-03-31,absent,Halvorsen_price_list_2026.xlsx,"Price list 2026!D10 is blank; Price update Dec!D9 later gives 25.31","Halvorsen Packaging (supplier)",2026-04-01
+price.LBL-P15,0.0670,per label,2026-12-01,open,documented,Halvorsen_price_list_2026.xlsx,"Price update Dec!D16, code LBL-P15","Halvorsen Packaging (supplier)",2026-12-01
+price.agreement_validity,LM-2026-04 valid to 2027-03-31,text,2026-04-01,2027-03-31,documented,Halvorsen_price_list_2026.xlsx,"Price list 2026!A3 states prices fixed under agreement LM-2026-04","Halvorsen Packaging (supplier)",2026-04-01
+price.sheet_update_instruction,"use these prices from now on and ignore the earlier list",text,2026-12-01,open,reported,Halvorsen_price_list_2026.xlsx,"Price update Dec!A2; supplier instruction, not a period rule","Halvorsen Packaging pricing team",2026-12-01
+packed.november_total,1521652.0,L,2026-11-01,2026-11-30,derived,ERP_export_packing_Nov2026.csv,"sum of 107 distinct records after removing 5 exact duplicate pairs",computed from ERP,2026-11-30
+packed.week45,457534.0,L,2026-11-02,2026-11-07,derived,ERP_export_packing_Nov2026.csv,"ISO week 45, all lines and products",computed from ERP,2026-11-07
+packed.week46,447421.0,L,2026-11-09,2026-11-14,derived,ERP_export_packing_Nov2026.csv,"ISO week 46, all lines and products",computed from ERP,2026-11-14
+packed.week47,358087.0,L,2026-11-16,2026-11-21,derived,ERP_export_packing_Nov2026.csv,"ISO week 47, all lines and products",computed from ERP,2026-11-21
+packed.week48,258610.0,L,2026-11-23,2026-11-27,derived,ERP_export_packing_Nov2026.csv,"ISO week 48, all lines and products",computed from ERP,2026-11-27
+packed.line_a_november,487293.5,L,2026-11-01,2026-11-30,derived,ERP_export_packing_Nov2026.csv,"sum of distinct records with Line=A",computed from ERP,2026-11-30
+packed.line_b_november,1034358.5,L,2026-11-01,2026-11-30,derived,ERP_export_packing_Nov2026.csv,"sum of distinct records with Line=B",computed from ERP,2026-11-30
+packed.duplicate_rows,5,pairs,2026-11-01,2026-11-30,conflicting,ERP_export_packing_Nov2026.csv,"rows 6/109, 89/110, 90/111, 96/112, 99/113 repeat order+batch+qty exactly",computed from ERP,2026-11-30
+
+
+chat.cover.glass.policy,"every product keeps two weeks of cover. Glass too. No exceptions.",text,2026-10-14,2026-10-14,reported,shift-leads-group-chat.txt,"line 14, message 14/10/2026 07:58",Nell Okafor,2026-10-14
+chat.cover.glass.policy,"Glass has no cover target. It never had one. We make glass to order only. Do not build glass stock.",text,2026-11-11,2026-11-11,conflicting,shift-leads-group-chat.txt,"line 38, message 11/11/2026 07:55",Nell Okafor,2026-11-11
+chat.changeover.duration,"30 minutes. Plan with 30 please, not more.",text,2026-10-19,2026-10-19,reported,shift-leads-group-chat.txt,"line 18, message 19/10/2026 07:40",Nell Okafor,2026-10-19
+chat.changeover.line_b,"Not on line B it isn't.",text,2026-10-19,2026-10-19,conflicting,shift-leads-group-chat.txt,"line 19, reply disagreeing about line B",Ravi Lindqvist,2026-10-19
+chat.energy.annual_cost,"about $600,000",USD,2026-01-01,2026-12-31,reported,shift-leads-group-chat.txt,"line 16, message 16/10/2026 09:30; stated from memory","Tomas Reyes",2026-10-16
+chat.energy.share_of_cost,about 2%,text,2026-10-16,2026-10-16,reported,shift-leads-group-chat.txt,"line 17, message 16/10/2026 09:41",Dario Vance,2026-10-16
+chat.gas.bill.september,,USD,2026-09-01,2026-09-30,absent,shift-leads-group-chat.txt,"line 20, message 20/10/2026 10:12 asks for it; no value in any file",Tomas Reyes,2026-10-20
+chat.ro.capacity.question,,L,2026-11-17,2026-11-17,reported,shift-leads-group-chat.txt,"line 46, question asked 17/11/2026 10:31; answer promised next day",Nell Okafor,2026-11-17
+chat.ro.permeate_flow,2.5,m3/h,2026-11-16,2026-11-16,reported,shift-leads-group-chat.txt,"line 45, message 17/11/2026 10:20; matches report p1 measurement",Imre Kader,2026-11-17
+chat.ro.permeate_flow,2.3,m3/h,2026-11-23,2026-11-23,reported,shift-leads-group-chat.txt,"line 49, message 23/11/2026 07:05; matches report p1 measurement",Imre Kader,2026-11-23
+chat.filler.speed,60%,%,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,"line 29, first said Filler A only; corrected on line 30 to both fillers",Imre Kader,2026-11-02
+chat.filler.speed,both fillers A and B at 60%,%,2026-11-02,2026-11-02,reported,shift-leads-group-chat.txt,"line 30, correction of line 29",Imre Kader,2026-11-02
+chat.filler.bottleneck,"Filler A was waiting for the tunnel, lane A was full. Not a filler fault.",text,2026-10-05,2026-10-05,conflicting,shift-leads-group-chat.txt,"line 5, contradicts line 4 which blames the filler",Imre Kader,2026-10-05
+chat.chiller.outage,"Chiller 1 is out. Chiller 2 only at 45%, low on refrigerant.",text,2026-11-09,2026-11-09,reported,shift-leads-group-chat.txt,"line 37, message 09/11/2026 08:15",Imre Kader,2026-11-09
+chat.chiller.restored,"Chiller 2 leak repaired and recharged. Chiller 1 back in service.",text,2026-11-13,2026-11-13,reported,shift-leads-group-chat.txt,"line 42, message 13/11/2026 16:30",Imre Kader,2026-11-13
+chat.clock.change,"Clocks went back on Sunday. The line B screen still shows summer time, check your times.",text,2026-10-26,2026-10-26,reported,shift-leads-group-chat.txt,"line 23, message 26/10/2026 07:15",Nell Okafor,2026-10-26
+chat.tank.timer,"Hot-water tank was already hot when we came in last night. Security says it was heating on Sunday from 10 in the morning.",text,2026-11-17,2026-11-17,conflicting,shift-leads-group-chat.txt,"line 43, contradicts line 44 and report p2 timer check",Sana Whitlow,2026-11-17
+chat.tank.timer.off,"It is off. I set it myself in October.",text,2026-11-17,2026-11-17,conflicting,shift-leads-group-chat.txt,"line 44, contradicts line 43",Imre Kader,2026-11-17
+chat.line_b.late_shift_cover,Kasia takes the line B late shift from Monday,text,2026-10-30,2026-10-30,reported,shift-leads-group-chat.txt,"line 25, message 30/10/2026 15:30",Nell Okafor,2026-10-30
+chat.production.line_b,"Line B finished classic 1.5 l, 3 batches. Changeover to lemon 1 l took 1 h 40 min.",text,2026-10-08,2026-10-08,reported,shift-leads-group-chat.txt,"line 9, message 08/10/2026 22:14",Ravi Lindqvist,2026-10-08
